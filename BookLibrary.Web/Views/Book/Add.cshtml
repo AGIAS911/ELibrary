@@ -1,0 +1,79 @@
+﻿<div class="col-xxl">
+    <div class="card mb-6">
+        <div class="card-header d-flex align-items-center justify-content-between">
+            <h5 class="mb-0">Add Book Page</h5>
+            
+        </div>
+        <div class="card-body">
+            <form asp-action="AddBookDetails" asp-controller="Book" method="post">
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" for="basic-icon-default-fullname">Title</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span id="basic-icon-default-fullname2" class="input-group-text"><i class="bx bx-text"></i></span>
+                            <input type="text" class="form-control" id="Title" name="Title" aria-label="John Doe" aria-describedby="basic-icon-default-fullname2">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" for="basic-icon-default-company">Author</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span id="basic-icon-default-company2" class="input-group-text"><i class="bx bx-user"></i></span>
+                            <input type="text" id="Author" name="Author" class="form-control"  aria-label="ACME Inc." aria-describedby="basic-icon-default-company2">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" >ISBN</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span class="input-group-text">
+                                <i class="bx bx-hash"></i>
+                            </span>
+                            <input type="text" id="ISBN" name="ISBN" class="form-control"  aria-label="john.doe" aria-describedby="basic-icon-default-email2">
+                            <span id="basic-icon-default-email2" class="input-group-text"></span>
+                        </div>
+                
+                    </div>
+                </div>
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" for="basic-icon-default-phone">Page Count</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span id="basic-icon-default-phone2" class="input-group-text">
+                                <i class="bx bx-grid-alt"></i>
+                            </span>
+                            <input type="text" id="PageCount" name="PageCount" class="form-control phone-mask"  aria-label="658 799 8941" aria-describedby="basic-icon-default-phone2">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" for="basic-icon-default-phone">Published Date</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span id="basic-icon-default-phone2" class="input-group-text">
+                                <i class="bx bx-calendar-plus"></i>
+                            </span>
+                            <input type="date" id="PublishedDate" name="PublishedDate" class="form-control phone-mask"  aria-label="658 799 8941" aria-describedby="basic-icon-default-phone2">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb-6">
+                    <label class="col-sm-2 col-form-label" for="basic-icon-default-message">Description</label>
+                    <div class="col-sm-10">
+                        <div class="input-group input-group-merge">
+                            <span id="basic-icon-default-message2" class="input-group-text"><i class="bx bx-comment"></i></span>
+                            <textarea id="Description" class="form-control" name="Description" aria-label="Hi, Do you have a moment to talk Joe?" aria-describedby="basic-icon-default-message2"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-end">
+                    <div class="col-sm-10">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,38 @@
+﻿
+
+@model Book
+<form asp-action="AddBookEdit" asp-controller="Book" method="post">
+    <input type="hidden" value="@Model.Id"  name="Id" id="Id"/>
+    <div class="row">
+        <div class="mb-3">
+            <label for="Title" class="form-label">Title</label>
+            <input type="text" class="form-control" id="Title" name="Title" required value="@Model.Title">
+        </div>
+        <div class="mb-3">
+            <label for="Author" class="form-label">Author</label>
+            <input type="text" class="form-control" id="Author" name="Author" required value="@Model.Author">
+        </div>
+        <div class="mb-3">
+            <label for="ISBN" class="form-label">ISBN</label>
+            <input type="text" class="form-control" id="ISBN" name="ISBN" required value="@Model.ISBN">
+        </div>
+        <div class="mb-3">
+            <label for="PageCount" class="form-label">Page Count</label>
+            <input type="text" class="form-control" id="PageCount" name="PageCount" required value="@Model.PageCount">
+        </div>
+        <div class="mb-3">
+            <label for="Title" class="form-label">Published Date</label>
+            <input type="date" class="form-control" id="PublishedDate" name="PublishedDate" required value="@Model.PublishedDate">
+        </div>
+        <div class="mb-3">
+            <label for="Description" class="form-label">Description</label>
+            <textarea class="form-control" id="Description" name="Description" rows="3">@Model.Description</textarea>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+
+    </div>
+
+</form>
+
